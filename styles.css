@@ -1,0 +1,175 @@
+/*General Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f9fafb;
+    color: #111;
+    line-height: 1.5;
+}
+
+/*container*/
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header{
+    background: #f9fafb;
+    padding: 1rem 0;
+    position: relative;
+}
+
+.header-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img{
+    height: 40px;
+}
+
+/*Navigation*/
+.nav ul{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav a{
+    text-decoration: none;
+    font-weight: 500;
+    color: #111;
+    transition: opacity 0.3s;
+}
+
+.nav a:hover {
+    opacity: 0.6;
+}
+
+/*Header Actions*/
+.header-actions{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.login{
+    color: #111;
+    text-decoration: none;
+    font-weight: 500;;
+}
+
+/* Buttons */
+.btn{
+    padding: 0.75rem 1.5rem;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-primary{
+    background: #111;
+    color: white;
+}
+
+.btn-primary:hover{
+    background: #444;
+}
+
+.btn-secondary{
+    border: 2px solid #888;
+    color: #111;
+    background: transparent;
+
+}
+
+.btn-secondary:hover{
+    background: #111;
+    color: white;
+    border-color: #111;
+}
+
+/* Mobile Menu */
+.menu-toggle{
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;;
+}
+
+.mobile-nav a{
+    text-decoration: none;
+    font-weight: 500;
+    color: #111;;
+}
+
+/* Hero Section*/
+.hero h1{
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 1rem;
+
+}
+
+.hero-subtitle{
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+
+}
+
+.highlight{
+    background: linear-gradient(90deg, #44BCFF, #FF44EC, #FF675E);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.trial {
+    margin-top: 1rem;
+    color: #666;
+}
+
+/* Hero Image */
+.hero-image{
+    margin-top: 2rem;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 800px;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav, .header-actions {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .mobile-nav.show {
+        display: flex;;
+    }
+
+    .hero-subtitle{
+        font-size: 1.8rem;;
+    }
+}
